@@ -5,6 +5,8 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shop.Api", "Shop.Api\Shop.Api.csproj", "{DA575885-7227-47F2-BC98-73FF67167A4C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shop.Api.Test", "Shop.Api.Test\Shop.Api.Test.csproj", "{3ECA1C6B-8140-42B0-90AB-AD85B74353CC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,18 @@ Global
 		{DA575885-7227-47F2-BC98-73FF67167A4C}.Release|x64.Build.0 = Release|Any CPU
 		{DA575885-7227-47F2-BC98-73FF67167A4C}.Release|x86.ActiveCfg = Release|Any CPU
 		{DA575885-7227-47F2-BC98-73FF67167A4C}.Release|x86.Build.0 = Release|Any CPU
+		{3ECA1C6B-8140-42B0-90AB-AD85B74353CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3ECA1C6B-8140-42B0-90AB-AD85B74353CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3ECA1C6B-8140-42B0-90AB-AD85B74353CC}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{3ECA1C6B-8140-42B0-90AB-AD85B74353CC}.Debug|x64.Build.0 = Debug|Any CPU
+		{3ECA1C6B-8140-42B0-90AB-AD85B74353CC}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{3ECA1C6B-8140-42B0-90AB-AD85B74353CC}.Debug|x86.Build.0 = Debug|Any CPU
+		{3ECA1C6B-8140-42B0-90AB-AD85B74353CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3ECA1C6B-8140-42B0-90AB-AD85B74353CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3ECA1C6B-8140-42B0-90AB-AD85B74353CC}.Release|x64.ActiveCfg = Release|Any CPU
+		{3ECA1C6B-8140-42B0-90AB-AD85B74353CC}.Release|x64.Build.0 = Release|Any CPU
+		{3ECA1C6B-8140-42B0-90AB-AD85B74353CC}.Release|x86.ActiveCfg = Release|Any CPU
+		{3ECA1C6B-8140-42B0-90AB-AD85B74353CC}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
